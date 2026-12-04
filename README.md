@@ -4,7 +4,7 @@
 
 This project checks whether an affordable consumer GPU can stand in for expensive data-centre hardware (such as the NVIDIA H200, about ZAR 900k) for scientific simulation. The main concern is the weak double-precision (FP64) performance of consumer cards.
 
-📄 **[Research Paper](docs/Scientific_Computing_on_Commodity_GPUs.pdf)** · 🖼️ **[Poster](docs/Analysis_on_commodity_gpus.pdf)**
+📄 **[Research Paper](./Scientific_Computing_on_Commodity_GPUs.pdf)** · 🖼️ **[Poster](./Analysis_on_commodity_gpus.pdf)**
 
 ## Setup
 
