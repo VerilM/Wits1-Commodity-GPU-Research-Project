@@ -31,6 +31,8 @@ In LAMMPS, the mixed-precision and FP32 runs ended within about 1.3 × 10⁻⁶ 
 
 Commodity GPUs can give meaningful speedups for workloads that tolerate single or mixed precision, such as molecular dynamics. They gain very little on FP64-dependent codes, and high memory bandwidth alone did not make up for weak FP64 performance. They are a workable option for some applications, but they don't replace data-centre GPUs.
 
+## Link to video
+https://drive.google.com/file/d/1pUZJmF9HNLGE6Ub7XLsPeuv3pKaKK7I5/view?usp=sharing
 ## Team
 
 Bradley Buys · Ntandoyenkosi Memela · Omolemo Molosiwa · Veril Modi
